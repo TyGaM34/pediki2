@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Энциклопедия — Все права защищены</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f7fa;
+      color: #1e2a3a;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    header nav a {
+      color: #cfe2ff;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 16px;
+    }
+
+    header nav a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .notice {
+      background: #fff3cd;
+      border: 2px solid #e0a800;
+      color: #664d03;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 32px;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .notice span.icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      margin-bottom: 28px;
+    }
+
+    .card h2 {
+      color: #1a3a5c;
+      margin-bottom: 14px;
+      font-size: 22px;
+    }
+
+    .card p {
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #1a3a5c;
+      color: #fff;
+      text-align: center;
+      padding: 24px 20px;
+      margin-top: auto;
+      font-size: 15px;
+    }
+
+    footer strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+    }
+
+    footer small {
+      color: #a8c4e0;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📚 Энциклопедия</h1>
+    <nav>
+      <a href="#">Главная</a>
+      <a href="#">Статьи</a>
+      <a href="#">О сайте</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="notice">
+      <span class="icon">🔒</span>
+      <div>
+        <strong>Сайт не собирает и не сохраняет ваши данные.</strong>
+        Мы не используем cookies, не ведём аналитику и не передаём информацию третьим лицам.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Добро пожаловать в Энциклопедию</h2>
+      <p>Здесь собраны проверенные статьи по самым разным темам — от истории и науки до культуры и техники. Материалы написаны простым языком и постоянно обновляются.</p>
+      <p>Все тексты и изображения, представленные на сайте, являются объектами авторского права. Копирование, распространение и любое использование материалов без разрешения правообладателя запрещены.</p>
+    </div>
+
+    <div class="card">
+      <h2>О защите данных</h2>
+      <p>Наш сайт полностью статичен: он не запрашивает персональные данные, не использует формы обратной связи и не устанавливает файлы cookie. Вы можете читать статьи анонимно.</p>
+    </div>
+  </main>
+
+  <footer>
+    <strong>© 2025 Энциклопедия. Все права защищены.</strong>
+    <small>Любое копирование материалов без согласия правообладателя запрещено.</small>
+  </footer>
+
+</body>
+</html>
